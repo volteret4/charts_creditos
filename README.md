@@ -26,9 +26,9 @@ docker compose up -d --build
 
 Se abre en <http://localhost:8794>.
 
-## Instalación desde REPEAT-ONE
+## Instalación desde tumtumpa
 
-Este módulo forma parte de [REPEAT-ONE](https://volteret4.github.io/repeat-one-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/repeat-one-web#instalación). Allí se llama `charts_creditos`.
+Este módulo forma parte de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/tumtumpa-web#instalación). Allí se llama `charts_creditos`.
 
 ## Cambiar a otro servicio
 

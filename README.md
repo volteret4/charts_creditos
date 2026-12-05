@@ -60,6 +60,10 @@ Hay dos colas independientes. La primera trae créditos y Last.fm; al terminar, 
 
 Un masterizador puede tener miles de discos. Con `YT_WORKERS=2`, 3000 discos son cerca de una hora de búsquedas de YouTube.
 
+## Buscar en Orpheus y Soulseek
+
+En el detalle de cada disco, **◈ Orpheus** enlaza a su grupo de torrents si existe (lo mira `charts_orpheus`, puerto 8745, con su clave de la API) o a la búsqueda si no, y **⇩ Soulseek** lo busca en el Nicotine+ del PC: el enlace `nicobuscar://` lo abre `~/Scripts/Musica/MoverMusica/nicobuscar.py`, que se lo pasa al plugin «Búsqueda externa». Sin `charts_orpheus` arrancado, el botón de Orpheus abre la búsqueda.
+
 ## Playlists de YouTube
 
 Sobre el grid, **▶ Álbumes**, **▶ EPs** y **▶ Singles** abren en YouTube una playlist temporal (sin cuenta) con lo que se está viendo: todos los vídeos de cada disco (los enlaces propios si los hay), sin repetir el mismo tema subido por varios canales. YouTube solo admite 50 vídeos en estas playlists, así que con más salen en tramos (1, 2, 3…).

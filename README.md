@@ -60,6 +60,12 @@ Hay dos colas independientes. La primera trae créditos y Last.fm; al terminar, 
 
 Un masterizador puede tener miles de discos. Con `YT_WORKERS=2`, 3000 discos son cerca de una hora de búsquedas de YouTube.
 
+## Playlists de YouTube
+
+Sobre el grid, **▶ Álbumes**, **▶ EPs** y **▶ Singles** abren en YouTube una playlist temporal (sin cuenta) con lo que se está viendo: un vídeo por disco, el enlace propio si lo hay y si no el mejor encontrado, sin repetir. YouTube solo admite 50 vídeos en estas playlists, así que con más salen en tramos (1, 2, 3…).
+
+`/api/playlists` da lo mismo por cada fuente para `scripts/charts_yt_playlists.py` de tumtumpa, que cada noche las crea como playlists de verdad en un canal de YouTube.
+
 ## Desarrollo
 
 Sin Docker y desde esta carpeta (lee `.env` si existe):

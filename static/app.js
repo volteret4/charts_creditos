@@ -391,6 +391,7 @@ function render(data) {
   const pending = ALL.filter(a => a.videos === null).length;
   document.getElementById('grid-count').textContent = `${data.length} discos · ${withVideo} con vídeo`
     + (pending ? ` · ${pending} por buscar` : '');
+  if (window.ytTempRender) ytTempRender(data);
   // Cada disco sale una vez, en su primer rol
   for (const r of ROLES) {
     const items = data.filter(a => (a.roles || [])[0] === r);

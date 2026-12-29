@@ -2,6 +2,8 @@
 
 Visor al estilo de `charts_artistas`, pero por créditos técnicos: escribes el nombre de un productor, un ingeniero o un masterizador y muestra los discos en los que ha trabajado, con vídeos de YouTube y la información de Last.fm.
 
+**[Instalación](#instalación-individual)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/charts_creditos/)
+
 ## Para qué sirve
 
 Para explorar de un vistazo lo que ha producido, mezclado, masterizado, grabado o remezclado alguien: un mosaico de portadas agrupado por rol, guardado en tu servidor para no repetir consultas.
@@ -29,6 +31,10 @@ Se abre en <http://localhost:8794>.
 ## Instalación desde tumtumpa
 
 Este módulo forma parte de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/tumtumpa-web#instalación). Allí se llama `charts_creditos`.
+
+## Uso
+
+Escribe el nombre de un productor, mezclador o ingeniero, elige la coincidencia correcta y qué secciones traer. Los discos se van completando en segundo plano. Pulsa uno para ver sus vídeos y su información.
 
 ## Cambiar a otro servicio
 
